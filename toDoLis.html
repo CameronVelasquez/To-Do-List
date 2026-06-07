@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" style="padding:0%;margin:0%; width:100%; height:fit-content;">
+<head>
+    <meta charset="UTF-8">
+    <title>To Do List</title>
+</head>
+<body style="margin:0%; padding:0%; display:flex; flex-direction:column;">
+
+    <header style="background-color:#87de8e;height: min-content;width: 100%;">
+        <h1 style=text-align:center; >- To Do List -</h1>
+    </header>
+
+    <main style="display:flex; flex-direction: column; gap:1.5rem; padding-left:80px; padding-right:80px;padding-top: 30px ;padding-bottom:30px; height:max-content; background-color: antiquewhite;" >
+        <section>
+            <button for="task" id='addTask'>Add Task</button>
+            <button for="search"  id="searchTask">Search Task</button>
+            <input id="search" type="text" placeholder="Which Task you wanna find?" style="width:60%;">
+            <br> //aqui abajo hay un input display:none//
+            <input style="display:none;background-color:greenyellow;width:90%" id="task" type="text" placeholder="What Do you wanna add today?">
+        </section>
+
+        <form style="display:flex; flex-direction:column; gap:3px;height:min-content;">
+            <div>
+                 <input type="checkbox" id="task1" name="todo" value="html"></input>
+                 <label for="task1">Aprender HTML básico</label>
+            </div>
+            <div>
+                 <input type="checkbox" id="task2" name="todo" value="css"></input>
+                 <label for="task2">Diseñar con CSS</label>
+            </div>
+            <div>
+                 <input type="checkbox" id="task3" name="todo" value="js" ></input>
+                 <label for="task3">Programar en JavaScript (Pre-marcado)</label>
+            </div>
+            <div>
+                 <input type="checkbox" id="task4" name="todo" value="js" ></input>
+                 <label for="task4">Lorem ipsum dolor sit amet.</label>
+            </div>
+            <div>
+                 <input type="checkbox" id="task5" name="todo" value="js" ></input>
+                 <label for="task5">Lorem ipsum dolor sit amet consectetur.</label>
+            </div>
+            <div>
+                 <input type="checkbox" id="task6" name="todo" value="js" ></input>
+                 <label for="task6">Lorem ipsum dolor sit.</label>
+            </div>
+            <div>
+                 <input type="checkbox" id="task7" name="todo" value="js" ></input>
+                 <label for="task7">Lorem ipsum dolor sit.</label>
+            </div>
+            <div>
+                 <input type="checkbox" id="task8" name="todo" value="js" ></input>
+                 <label for="task8">Lorem, ipsum dolor.</label>
+            </div>
+            <div>
+                 <input type="checkbox" id="task9" name="todo" value="js" ></input>
+                 <label for="task9">Lorem ipsum dolor sit amet consectetur adipisicing elit.</label>
+            </div>
+            <div>
+                 <input type="checkbox" id="task10" name="todo" value="js" ></input>
+                 <label for="task10">Lorem ipsum dolor sit amet.</label>
+            </div>
+        </form>
+
+        <section>
+            <button>Next Page <i class="fa fa-arrow-right" aria-hidden="true"></i></button>            
+        </section>
+
+    </main>
+
+    <footer style="display:flex; justify-content:center; background-color:#87de8e; width:100%;    ">
+        <p>Developed by CameronLino © 2026</p>
+    </footer>
+</body>
+</html>             
